@@ -15,6 +15,7 @@ connectDb = require("./config/database.js");
 connectDb();
 checkRedis();
 
+
 //application based middleware
 app.use(express.json());
 app.use(cookieParser());
