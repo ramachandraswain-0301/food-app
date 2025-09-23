@@ -2,6 +2,7 @@ const express = require("express");
 const app = express() ;
 const cookieParser = require("cookie-parser");
 require("dotenv").config();
+const {checkRedis} = require("./config/redis.js")
 
 const user = require("./router/user.router.js");
 const consumer = require("./router/consumer.router.js");
@@ -12,6 +13,7 @@ const order = require("./router/order.router.js")
 // data base connection 
 connectDb = require("./config/database.js");
 connectDb();
+checkRedis();
 
 //application based middleware
 app.use(express.json());

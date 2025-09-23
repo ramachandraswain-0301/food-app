@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 mongoDbUrl = process.env.mongoDbUrl ;
-console.log(mongoDbUrl);
+//console.log(mongoDbUrl);
 
 
 connectDb = async ()=>{
